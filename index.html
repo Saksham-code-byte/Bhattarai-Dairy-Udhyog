@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhattarai Dairy Udhyog - Fresh Dairy Products</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Our CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥛</text></svg>">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo-container">
+      <div class="logo-circle">
+        <span class="logo-icon" aria-hidden="true">🥛</span>
+      </div>
+      <div class="logo-text">
+        <h1>भट्टराई डेरी उद्योग</h1>
+        <p class="tagline">Fresh & Pure Dairy from Butwal</p>
+      </div>
+    </div>
+    <p class="welcome-text">Pure Dairy, Pure Happiness</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-nav" aria-label="Main Navigation">
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#delivery">Delivery</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="cart-icon">
+        <a href="#cart" id="cart-nav-button" aria-label="Shopping Cart">
+          <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Fresh Dairy Products from Butwal</h2>
+      <p>Fresh from our dairy farm in Kalikanagar, Butwal. Experience the taste of purity with our traditional dairy products delivered to your doorstep.</p>
+      <div class="features">
+        <div class="feature">
+          <i class="fas fa-check-circle" aria-hidden="true"></i>
+          <span>100% Natural</span>
+        </div>
+        <div class="feature">
+          <i class="fas fa-check-circle" aria-hidden="true"></i>
+          <span>Fresh Daily</span>
+        </div>
+        <div class="feature">
+          <i class="fas fa-check-circle" aria-hidden="true"></i>
+          <span>Home Delivery</span>
+        </div>
+      </div>
+      <a href="#products" class="order-btn">
+        <i class="fas fa-shopping-cart" aria-hidden="true"></i> Order Now
+      </a>
+    </div>
+  </section>
+
+  <!-- Delivery Info -->
+  <section class="delivery-info" id="delivery">
+    <h2><i class="fas fa-truck" aria-hidden="true"></i> Delivery Information</h2>
+    <div class="info-grid">
+      <div class="info-card">
+        <i class="fas fa-clock" aria-hidden="true"></i>
+        <h3>Opening Hours</h3>
+        <p>6:00 AM - 9:00 PM</p>
+        <p class="small">Everyday</p>
+      </div>
+      <div class="info-card">
+        <i class="fas fa-money-bill-wave" aria-hidden="true"></i>
+        <h3>Minimum Order</h3>
+        <p>Rs. 300</p>
+        <p class="small">Cash on Delivery</p>
+      </div>
+      <div class="info-card">
+        <i class="fas fa-shipping-fast" aria-hidden="true"></i>
+        <h3>Delivery Time</h3>
+        <p>Within 2 Hours</p>
+        <p class="small">Rs. 30 Delivery Charge</p>
+      </div>
+      <div class="info-card">
+        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+        <h3>Delivery Area</h3>
+        <p>Butwal Only</p>
+        <p class="small">Kalikanagar Chauraha</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <h2>Our Premium Dairy Products</h2>
+    <p class="section-subtitle">Freshly made, delivered daily to your home</p>
+    
+    <!-- Product Filter -->
+    <div class="filter" role="tablist">
+      <button class="filter-btn active" data-filter="all" aria-selected="true">All</button>
+      <button class="filter-btn" data-filter="milk" aria-selected="false">Milk</button>
+      <button class="filter-btn" data-filter="solid" aria-selected="false">Solid</button>
+      <button class="filter-btn" data-filter="drink" aria-selected="false">Drinks</button>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid">
+      <!-- Products will be loaded by JavaScript -->
+    </div>
+  </section>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cart">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-cart" aria-hidden="true"></i> Your Cart</h3>
+      <button class="close-cart" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items">
+      <!-- Cart items will be loaded by JavaScript -->
+    </div>
+    <div class="cart-summary">
+      <div class="summary-row">
+        <span>Subtotal:</span>
+        <span class="price">Rs. <span id="subtotal">0</span></span>
+      </div>
+      <div class="summary-row">
+        <span>Delivery:</span>
+        <span class="price">Rs. 30</span>
+      </div>
+      <div class="summary-row total">
+        <span>Total:</span>
+        <span class="price">Rs. <span id="total">30</span></span>
+      </div>
+      <div class="promo-code">
+        <input type="text" id="promo-input" placeholder="Promo Code: DAIRY5" aria-label="Promo Code">
+        <button id="apply-promo" aria-label="Apply promo code">Apply</button>
+      </div>
+      <button class="checkout-btn" id="checkout">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i> Order on WhatsApp
+      </button>
+      <p class="note">Minimum order: Rs. 300</p>
+      <p class="note">Free delivery on orders above Rs. 1000</p>
+    </div>
+  </div>
+  <div class="cart-overlay"></div>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2><i class="fas fa-phone-alt" aria-hidden="true"></i> Contact Us</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+          <div>
+            <h3>Location</h3>
+            <p>Kalikanagar Chauraha, Butwal</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone" aria-hidden="true"></i>
+          <div>
+            <h3>Phone</h3>
+            <p>+977 985-7088097</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-clock" aria-hidden="true"></i>
+          <div>
+            <h3>Opening Hours</h3>
+            <p>6:00 AM - 9:00 PM (Everyday)</p>
+          </div>
+        </div>
+        <a href="https://wa.me/9779857088097" class="whatsapp-btn" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+        </a>
+      </div>
+      <div class="offer-box">
+        <h3><i class="fas fa-gift" aria-hidden="true"></i> Special Offers</h3>
+        <ul>
+          <li>5% automatic discount on orders above Rs. 1000</li>
+          <li>Use code <strong>DAIRY5</strong> for 5% off</li>
+          <li>First 100 customers only</li>
+          <li>Free delivery on orders above Rs. 1000</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>भट्टराई डेरी उद्योग</h3>
+        <p>Fresh dairy products since 2000</p>
+        <p>Kalikanagar Chauraha, Butwal</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p><i class="fas fa-phone" aria-hidden="true"></i> 9857088097</p>
+        <p><i class="fas fa-clock" aria-hidden="true"></i> 6AM - 9PM</p>
+        <p><i class="fas fa-money-bill" aria-hidden="true"></i> Cash on Delivery</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="current-year">2024</span> Bhattarai Dairy Udhyog. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Cart Button -->
+  <button class="floating-cart" aria-label="Open cart">
+    <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+    <span class="floating-count">0</span>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
